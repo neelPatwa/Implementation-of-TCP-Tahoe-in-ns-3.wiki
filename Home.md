@@ -31,6 +31,20 @@
 * Verified the result by running the tcp-variants-comparisons.cc and fifth.cc with TcpTahoe ,plotted the graphs and compared them with TcpNewReno
 * Had discussion with the mentor for verification of implementation.
 
+### Week 7 (29 October -05 October 2018):
+
+* Changed TcpTahoe's logic
+* Run check-style.py on modified files,updated tcp.rst file for documentation.
+* Studied ECN and SACK behavior in NS3.
+
+
+### Week 8 (06 October -12 October 2018):
+
+* Created Test suite for Tcp Tahoe.
+
+
+
+
 
 
 
